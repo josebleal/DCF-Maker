@@ -1,14 +1,27 @@
-# IC DCF Maker
-> Investment Club Discounted Cash Flow Calculator
+<div align="center">
 
-A production-quality DCF valuation tool for undergraduate investment clubs. Automatically pulls 5+ years of historical financial data, builds bear/base/bull forecasts using defensible assumptions, and outputs a full DCF model with editable parameters.
+# DCF Maker
+
+**Discounted cash flow valuation tool for undergraduate investment clubs: type a ticker, get a full bear, base and bull DCF.**
+
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+
+</div>
+
+
+## About
+
+A production quality DCF valuation tool for undergraduate investment clubs. Automatically pulls 5+ years of historical financial data, builds bear/base/bull forecasts using defensible assumptions, and outputs a full DCF model with editable parameters.
 
 ---
 
 ## Architecture
 
 ```
-IC DCF Maker/
+DCF-Maker/
 ├── backend/                    # Python FastAPI
 │   ├── main.py                 # App entry point + CORS
 │   ├── api/
@@ -87,7 +100,7 @@ IV/Share      = Equity Value / Diluted Shares
 ### 1. Backend
 
 ```bash
-cd "IC DCF Maker/backend"
+cd backend
 python -m venv venv
 source venv/bin/activate          # Windows: venv\Scripts\activate
 pip install -r requirements.txt
@@ -99,7 +112,7 @@ API docs available at: http://localhost:8000/docs
 ### 2. Frontend
 
 ```bash
-cd "IC DCF Maker/frontend"
+cd frontend
 npm install
 npm run dev
 ```
@@ -183,3 +196,9 @@ Then swap in the provider in `api/routes.py`.
 6. **TIKR pasted-table parser** — detect and parse HTML table paste from TIKR web
 7. **Comps table** — pull sector EV/EBITDA, P/E multiples for sanity check
 8. **Real WACC** — pull 10-year treasury rate automatically, compute CAPM properly
+
+---
+
+## Author
+
+**José Guilherme Brol Leal** · [LinkedIn](https://www.linkedin.com/in/josebleal) · [josebleal.me](https://josebleal.me)
