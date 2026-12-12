@@ -4,6 +4,8 @@
 
 **Discounted cash flow valuation tool for undergraduate investment clubs: type a ticker, get a full bear, base and bull DCF.**
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-dcf--maker.vercel.app-000000?style=for-the-badge&logo=vercel)](https://dcf-maker.vercel.app)
+
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-14-000000?logo=nextdotjs&logoColor=white)
